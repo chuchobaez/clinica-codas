@@ -1,5 +1,6 @@
 "use client";
 
+import { Brand } from "./brand";
 import { ArrowDown, CalendarDays, CircleHelp, ClipboardList, Clock3, Cross, FolderOpen, MapPin, MessagesSquare, Phone, ScanLine, UsersRound } from "lucide-react";
 import { TeamGallery } from "./team";
 import { ScrollPanels, SectionTextMotion } from "./motion";
@@ -140,7 +141,7 @@ export default function Home() {
     </div>
   </div>
   <footer className="wrap contact-footer">
-    <a className="brand" href="#inicio" aria-label="Clínica Codas, inicio"><span className="mark" aria-hidden="true">✳</span><span><small>CLÍNICA</small>codas<span className="dot">.</span></span></a>
+    <Brand />
     <small>Demo privada · eien innovations tech</small>
   </footer>
 </section>

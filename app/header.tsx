@@ -1,5 +1,6 @@
 "use client";
 
+import { Brand } from "./brand";
 import { CalendarDays, ClipboardList, MapPin, Menu, MessageSquareText, Sparkles, UsersRound, X } from "lucide-react";
 import { useRef, useState, type MouseEvent } from "react";
 
@@ -53,10 +54,7 @@ export function Header() {
   return (
     <>
       <header className="top glass">
-        <a className="brand" href="#inicio" aria-label="Clínica Codas, inicio">
-          <span className="mark" aria-hidden="true">✳</span>
-          <span><small>CLÍNICA</small>codas<span className="dot">.</span></span>
-        </a>
+        <Brand />
         <nav className="desktop-nav" aria-label="Navegación principal">
           {links.map(([href, label, Icon]) => <a key={href} href={href}><Icon size={17} strokeWidth={1.65} aria-hidden="true" /> {label}</a>)}
         </nav>
